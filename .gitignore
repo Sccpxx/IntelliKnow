@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtualenv
+venv/
+.venv/
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.next/
+
+# IDE
+.vscode/
+.idea/
+
+# Env
+.env
+backend/.env
+
+# Data (runtime)
+backend/data/chroma/
+backend/data/uploads/*
+!backend/data/uploads/.gitkeep
+backend/data/*.db
+
+# OS
+.DS_Store
+Thumbs.db
