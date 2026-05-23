@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "intelliknow"
+version = "0.1.0"
+description = "轻量级企业知识管理与智能问答系统"
+requires-python = ">=3.11"
+
+[tool.setuptools.packages.find]
+where = ["."]

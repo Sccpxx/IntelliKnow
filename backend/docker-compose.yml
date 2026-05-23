@@ -1,0 +1,16 @@
+version: "3.8"
+
+services:
+  backend:
+    build: .
+    container_name: intelliknow-backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+    environment:
+      - DEBUG=false
+      - DATABASE_URL=sqlite+aiosqlite:///./data/intelliknow.db
+      - CHROMA_PERSIST_DIR=./data/chroma
+      - LLM_API_KEY=${LLM_API_KEY}
+    restart: unless-stopped

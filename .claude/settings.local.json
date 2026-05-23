@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(py -3 -c \"import sqlalchemy; print\\('sqlalchemy OK'\\)\")",
+      "Bash(py -3 -c \"import pydantic_settings; print\\('pydantic-settings OK'\\)\")",
+      "Bash(py -3 -c \"from docx import Document; print\\('python-docx OK'\\)\")",
+      "Bash(py -3 -c \"from langchain_text_splitters import RecursiveCharacterTextSplitter; print\\('langchain-text-splitters OK'\\)\")",
+      "Bash(curl *)",
+      "Bash(python *)",
+      "Bash(pkill -f uvicorn)"
+    ]
+  }
+}
